@@ -226,7 +226,8 @@ tests/unit/         Testes de lógica (sem banco)
 | [`v2.4-snap-iv`](../../tree/v2.4-snap-iv) | Questionário SNAP-IV no app |
 | [`v2.5-telas-novas`](../../tree/v2.5-telas-novas) | Telas novas, ajustes visuais e a tela Sobre o aplicativo |
 | [`v3.0-banca`](../../tree/v3.0-banca) | Versão apresentada à banca (17/11/2026) |
-| [`v3.1-final`](../../tree/v3.1-final) | Versão final aprovada: a da banca, com o rótulo "Demais" do SNAP-IV numa linha só e a licença MIT. É a versão do registro do software |
+| [`v3.1-final`](../../tree/v3.1-final) | Versão aprovada na banca, com o rótulo "Demais" do SNAP-IV numa linha só |
+| [`v3.2-final`](../../tree/v3.2-final) | Versão final, com a licença MIT. É a versão do registro do software (INPI) |
 
 ## Equipe
 
