@@ -226,6 +226,7 @@ tests/unit/         Testes de lógica (sem banco)
 | [`v2.4-snap-iv`](../../tree/v2.4-snap-iv) | Questionário SNAP-IV no app |
 | [`v2.5-telas-novas`](../../tree/v2.5-telas-novas) | Telas novas, ajustes visuais e a tela Sobre o aplicativo |
 | [`v3.0-banca`](../../tree/v3.0-banca) | Versão apresentada à banca (17/11/2026) |
+| [`v3.1-final`](../../tree/v3.1-final) | Versão final aprovada: a da banca, com o rótulo "Demais" do SNAP-IV numa linha só e a licença MIT. É a versão do registro do software |
 
 ## Equipe
 
@@ -241,3 +242,7 @@ Projeto do Centro Universitário CESMAC, com o CITEC.
 ## Créditos
 
 A base do painel web foi criada a partir do template [admin-template](https://github.com/CarlosWGama/admin-template), de **Carlos W. Gama**, distribuído sob a licença MIT.
+
+## Licença
+
+Código aberto sob a [licença MIT](LICENSE). O nome Conecta TDAH SUS e os logos do CESMAC não fazem parte da licença do código.
